@@ -1,0 +1,23 @@
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+
+# Dataset (stored separately)
+RipAID_v1.0.0/
+datasets/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
